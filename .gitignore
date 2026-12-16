@@ -27,4 +27,5 @@ fp-info-cache
 *.ses
 
 sensor-temp-ds18b20/production/backups/
+sensor-temp-ds18b20/.history/
 
