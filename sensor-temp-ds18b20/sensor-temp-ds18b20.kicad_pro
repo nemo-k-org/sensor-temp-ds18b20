@@ -264,7 +264,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "v2"
+      "sch_revision": "v3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -685,7 +685,7 @@
         "uuid": "9538e4ed-27e6-4c37-b989-9859dc0d49e8"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-6,#PWR104,C1,Cboot1,Chf1,Cin1,Cvcc1,D1,Lpwr1,U1",
     "variants": []
   },
   "sheets": [
